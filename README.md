@@ -6,5 +6,5 @@
 
 
 means either renting GPU compute or calling a paid inference API — there's no
-way around that cost. Everything else in this repo
+way around that cost. Everything
 
