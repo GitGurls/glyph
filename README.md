@@ -5,6 +5,4 @@
 
 
 
-means either renting GPU compute or calling a paid inference API — there's no
-way around that cost. Everything
 
